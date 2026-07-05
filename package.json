@@ -1,0 +1,22 @@
+{
+  "name": "cpu-temp-tool",
+  "version": "1.0.0",
+  "description": "CLI monitor for CPU Tdie, coolant temp, RAM and CPU usage",
+  "type": "module",
+  "bin": {
+    "cpu-temp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "start:prod": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
